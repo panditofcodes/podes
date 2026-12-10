@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment
+podes/
+venv/
+.env
+.env.*
+
+# Keep example environment file
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+
+# Local backups
+knowledge_backup_*/
+
+# Test artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local development tooling
+app/.github/modernize/
